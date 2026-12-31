@@ -1,0 +1,11 @@
+version: 1
+projects:
+  - id: model-dev
+    name: 模型开发项目
+    description: 模型设计、生成、校验与交付的主项目
+    resources:
+      knowledge: [common, model-dev]
+      skills: [common, model-dev]
+      learnings: [common, model-dev]
+      agents: [common, model-dev]
+      docs: [common, model-dev]

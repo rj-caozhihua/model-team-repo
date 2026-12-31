@@ -1,0 +1,23 @@
+version: 1
+roles:
+  - id: dev
+    description: 模型开发工程师：负责模型设计、模板实现、调试与交付
+    resources:
+      knowledge: [common, dev]
+      skills: [common, dev]
+      agents: [common, dev]
+      docs: [common, dev]
+  - id: tester
+    description: 测试工程师：负责测试方案、回归验证与质量把关
+    resources:
+      knowledge: [common, tester]
+      skills: [common, tester]
+      agents: [common, tester]
+      docs: [common, tester]
+  - id: ops
+    description: 运维与交付工程师：负责部署、版本管理与现场排查
+    resources:
+      knowledge: [common, ops]
+      skills: [common, ops]
+      agents: [common, ops]
+      docs: [common, ops]
